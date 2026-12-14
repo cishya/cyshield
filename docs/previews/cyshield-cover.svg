@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1629"/>
+      <stop offset="100%" stop-color="#081220"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="160" y1="80" x2="290" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="19" stroke="#1E293B" stroke-width="2"/>
+  <path d="M225 76L305 108V174C305 228 271 268 225 288C179 268 145 228 145 174V108L225 76Z" fill="#0F172A" stroke="url(#shield)" stroke-width="5"/>
+  <path d="M225 110L275 130V172C275 208 253 235 225 250C197 235 175 208 175 172V130L225 110Z" fill="url(#shield)" fill-opacity="0.18" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M202 180L218 196L250 162" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="365" y="158" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="2">CYSHIELD</text>
+  <text x="365" y="205" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22">Security Application Repository — Scaffold Initialized</text>
+  <rect x="365" y="232" width="215" height="34" rx="17" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="387" y="254" fill="#7DD3FC" font-family="Consolas, monospace" font-size="14">PRIVATE • STATUS: PLANNED</text>
+</svg>

@@ -1,0 +1,33 @@
+# Environments & Secrets (never commit credentials or keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+
+# Dependencies & Builds
+node_modules/
+dist/
+build/
+out/
+target/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Binaries & Packages
+*.exe
+*.dll
+*.msi
+*.apk
+*.zip
+
+# Logs & OS Artifacts
+*.log
+.DS_Store
+Thumbs.db
