@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">cySHield</string>
+    <string name="brand_maker">cishya</string>
+    <string name="accessibility_service_label">cySHield Real-Time App Guard</string>
+    <string name="accessibility_service_description">Monitors selected messaging and browser apps strictly on-device to immediately detect and block suspicious phishing links, account-hijack prompts, and dangerous APK drops before an account can be compromised. No personal chats or data ever leave your device.</string>
+    <string name="notification_listener_label">cySHield Message Link Scanner</string>
+    <string name="vpn_service_label">cySHield Local DNS Firewall</string>
+    <string name="link_guard_label">cySHield Link Guard</string>
+    <string name="fgs_channel_name">Protection Status</string>
+    <string name="fgs_channel_desc">Persistent status notification keeping cySHield active even when the app is closed</string>
+    <string name="alert_channel_name">Threat Quarantine Alerts</string>
+    <string name="alert_channel_desc">Immediate security alerts when suspicious links or account-hijack attempts are blocked</string>
+</resources>

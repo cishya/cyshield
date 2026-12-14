@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCE4EE"/>
+      <stop offset="50%" stop-color="#BAC6D7"/>
+      <stop offset="100%" stop-color="#9AA9BF"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+  <text x="56" y="54" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">cishya cySHield — Frost Liquid Glass Interface Overview</text>
+  <text x="56" y="80" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="14">UI layout preview reflecting v1.0.1+: optical glass bevels, blurred dock, live file scanner, and IP/Camera intrusion tools</text>
+
+  <!-- Phone 1: Shield Hub -->
+  <g transform="translate(56, 108)">
+    <rect width="332" height="572" rx="36" fill="url(#bg)" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="24" y="34" fill="#0891B2" font-family="Consolas, monospace" font-size="10" font-weight="700" letter-spacing="2">CISHYA</text>
+    <text x="24" y="56" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">cy<tspan fill="#0284C7">SH</tspan>ield</text>
+    <rect x="206" y="34" width="104" height="26" rx="13" fill="#059669" fill-opacity="0.16" stroke="#FFFFFF"/>
+    <text x="220" y="51" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">MAX SHIELD</text>
+
+    <rect x="18" y="76" width="296" height="236" rx="26" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <path d="M166 96L200 110V136C200 158 186 175 166 183C146 175 132 158 132 136V110L166 96Z" fill="#0284C7" fill-opacity="0.16" stroke="#0284C7" stroke-width="3"/>
+    <path d="M154 139L163 148L179 131" stroke="#0284C7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="166" y="206" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Maximum Shield Active</text>
+    <text x="166" y="224" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">Runs persistently even when app is closed</text>
+    <rect x="34" y="242" width="150" height="36" rx="18" fill="url(#cta)"/>
+    <text x="109" y="264" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Start Protecting</text>
+    <rect x="192" y="242" width="106" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.55" stroke="#FFFFFF"/>
+    <text x="245" y="264" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Scan</text>
+
+    <rect x="18" y="326" width="296" height="72" rx="22" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="34" y="350" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Protected Messengers &amp; Apps</text>
+    <rect x="34" y="362" width="74" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.58"/>
+    <text x="46" y="377" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="10">Telegram</text>
+    <rect x="114" y="362" width="68" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.58"/>
+    <text x="128" y="377" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="10">Discord</text>
+    <rect x="188" y="362" width="76" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.58"/>
+    <text x="198" y="377" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="10">WhatsApp</text>
+
+    <rect x="18" y="410" width="296" height="88" rx="22" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="34" y="434" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Security Tools &amp; Defense Layers</text>
+    <text x="34" y="456" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Camera &amp; Mic Intrusion Guard • ARMED</text>
+    <text x="34" y="476" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Full-Device DNS Firewall • ARMED</text>
+
+    <!-- Blurred Frosted Dock -->
+    <rect x="16" y="510" width="300" height="46" rx="23" fill="#EDF3FA" fill-opacity="0.92" stroke="#FFFFFF" stroke-width="1.5"/>
+    <rect x="24" y="516" width="72" height="34" rx="17" fill="#0284C7" fill-opacity="0.22" stroke="#FFFFFF"/>
+    <text x="60" y="537" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Shield</text>
+    <text x="128" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Scan</text>
+    <text x="184" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Apps</text>
+    <text x="236" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Threats</text>
+    <text x="286" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Profile</text>
+  </g>
+
+  <!-- Phone 2: Deep Device Scan -->
+  <g transform="translate(434, 108)">
+    <rect width="332" height="572" rx="36" fill="url(#bg)" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="24" y="44" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Deep Device Scan</text>
+    <text x="24" y="62" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">Audits all phone files, APKs &amp; apps</text>
+
+    <rect x="18" y="78" width="296" height="194" rx="24" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="34" y="102" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Scanning Device...</text>
+    <text x="34" y="120" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">418 files • 84 apps • 1 risk</text>
+    <rect x="34" y="132" width="264" height="6" rx="3" fill="#0284C7"/>
+    <rect x="34" y="148" width="264" height="68" rx="12" fill="#FFFFFF" fill-opacity="0.48" stroke="#FFFFFF"/>
+    <text x="44" y="164" fill="#0284C7" font-family="Consolas, monospace" font-size="9" font-weight="700">LIVE SCANNED ITEMS</text>
+    <text x="44" y="178" fill="#334155" font-family="Consolas, monospace" font-size="9">✓ App (84/84): Chrome — base.apk</text>
+    <text x="44" y="191" fill="#E11D48" font-family="Consolas, monospace" font-size="9">! gift_photo.jpg.apk — Download/</text>
+    <text x="44" y="204" fill="#334155" font-family="Consolas, monospace" font-size="9">✓ report.docx — Documents/report.docx</text>
+    <rect x="34" y="226" width="264" height="32" rx="16" fill="url(#cta)"/>
+    <text x="166" y="246" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Scan Every File</text>
+
+    <rect x="18" y="286" width="296" height="208" rx="24" fill="url(#glass)" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="34" y="302" width="136" height="22" rx="11" fill="#E11D48" fill-opacity="0.16"/>
+    <text x="46" y="317" fill="#E11D48" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Critical Threat • 96/100</text>
+    <text x="34" y="344" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">gift_photo.jpg.apk</text>
+    <text x="34" y="360" fill="#E11D48" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Messenger Spreader Worm APK</text>
+    <rect x="34" y="370" width="264" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.55"/>
+    <text x="44" y="385" fill="#0284C7" font-family="Consolas, monospace" font-size="8" font-weight="700">FILE LOCATION (TAP TO OPEN)</text>
+    <text x="44" y="400" fill="#334155" font-family="Consolas, monospace" font-size="9">/storage/emulated/0/Download/gift_photo.jpg.apk</text>
+    <text x="34" y="432" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="10">• Double-extension installer + Telegram Bot C2</text>
+
+    <rect x="34" y="446" width="82" height="32" rx="16" fill="#0284C7" fill-opacity="0.16" stroke="#0284C7"/>
+    <text x="75" y="466" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Locate</text>
+    <rect x="125" y="446" width="82" height="32" rx="16" fill="#D97706" fill-opacity="0.16" stroke="#D97706"/>
+    <text x="166" y="466" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Block</text>
+    <rect x="216" y="446" width="82" height="32" rx="16" fill="#E11D48" fill-opacity="0.16" stroke="#E11D48"/>
+    <text x="257" y="466" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Delete</text>
+
+    <rect x="16" y="510" width="300" height="46" rx="23" fill="#EDF3FA" fill-opacity="0.92" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="54" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Shield</text>
+    <rect x="86" y="516" width="72" height="34" rx="17" fill="#0284C7" fill-opacity="0.22" stroke="#FFFFFF"/>
+    <text x="122" y="537" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Scan</text>
+    <text x="184" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Apps</text>
+    <text x="236" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Threats</text>
+    <text x="286" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Profile</text>
+  </g>
+
+  <!-- Phone 3: Security Tools & IP/Camera Guard -->
+  <g transform="translate(812, 108)">
+    <rect width="332" height="572" rx="36" fill="url(#bg)" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="24" y="44" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Security Tools &amp; Guards</text>
+    <text x="24" y="62" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">Camera/Mic watch, IP/MITM audit &amp; DNS firewall</text>
+
+    <rect x="18" y="78" width="296" height="142" rx="24" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="34" y="104" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Camera &amp; Mic Intrusion Guard</text>
+    <text x="34" y="122" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">Blocks hidden sensor activation while locked</text>
+    <rect x="34" y="136" width="124" height="28" rx="14" fill="#059669" fill-opacity="0.16" stroke="#FFFFFF"/>
+    <text x="96" y="154" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Camera: Idle</text>
+    <rect x="174" y="136" width="124" height="28" rx="14" fill="#059669" fill-opacity="0.16" stroke="#FFFFFF"/>
+    <text x="236" y="154" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Mic: Idle</text>
+    <rect x="34" y="174" width="264" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.58"/>
+    <text x="166" y="192" text-anchor="middle" fill="#0284C7" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Android Privacy Dashboard / Kill Switch</text>
+
+    <rect x="18" y="232" width="296" height="176" rx="24" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="34" y="256" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">IP, Connection &amp; MITM Inspector</text>
+    <rect x="34" y="268" width="264" height="92" rx="12" fill="#FFFFFF" fill-opacity="0.52"/>
+    <text x="44" y="286" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">Wireless ADB: <tspan fill="#059669" font-weight="700">Disabled (Safe)</tspan></text>
+    <text x="44" y="304" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">HTTP Proxy MITM: <tspan fill="#059669" font-weight="700">None (Clean)</tspan></text>
+    <text x="44" y="322" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">User Root CAs: <tspan fill="#059669" font-weight="700">0 user CAs</tspan></text>
+    <text x="44" y="340" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">IP-Grabber &amp; Tunnel Guard: <tspan fill="#059669" font-weight="700">Armed</tspan></text>
+    <rect x="34" y="368" width="264" height="28" rx="14" fill="url(#cta)"/>
+    <text x="166" y="386" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Run IP &amp; Connection Audit</text>
+
+    <rect x="18" y="420" width="296" height="76" rx="22" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="34" y="446" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Internet &amp; DNS Worm Firewall</text>
+    <text x="34" y="468" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10">Blocks IP-grabbers, reverse tunnels &amp; C2 domains locally</text>
+
+    <rect x="16" y="510" width="300" height="46" rx="23" fill="#EDF3FA" fill-opacity="0.92" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="44" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Shield</text>
+    <text x="92" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Scan</text>
+    <text x="142" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Apps</text>
+    <text x="194" y="537" text-anchor="middle" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Threats</text>
+    <rect x="234" y="516" width="76" height="34" rx="17" fill="#0284C7" fill-opacity="0.22" stroke="#FFFFFF"/>
+    <text x="272" y="537" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Profile</text>
+  </g>
+</svg>

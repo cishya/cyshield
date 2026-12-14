@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cy_abyss">#050914</color>
+    <color name="cy_deep_ocean">#091326</color>
+    <color name="cy_cyan_glow">#38BDF8</color>
+    <color name="cy_aqua_core">#22D3EE</color>
+    <color name="cy_indigo_glass">#6366F1</color>
+    <color name="cy_emerald_safe">#34D399</color>
+    <color name="cy_crimson_block">#FB7185</color>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CyShield" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/cy_abyss</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.CyShield.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/cy_abyss</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.CyShield</item>
+    </style>
+
+    <style name="Theme.CyShield.Guard" parent="Theme.CyShield">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+</resources>

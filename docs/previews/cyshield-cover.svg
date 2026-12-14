@@ -1,22 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="50%" stop-color="#0D1629"/>
-      <stop offset="100%" stop-color="#081220"/>
+      <stop offset="0%" stop-color="#DCE4EE"/>
+      <stop offset="52%" stop-color="#BAC6D7"/>
+      <stop offset="100%" stop-color="#9AA9BF"/>
     </linearGradient>
-    <linearGradient id="shield" x1="160" y1="80" x2="290" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#6366F1"/>
+    <radialGradient id="orbA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 150) scale(260)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 220) scale(290)">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassCard" x1="80" y1="44" x2="1120" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="80" y1="44" x2="1120" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.80"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="160" y1="84" x2="290" y2="276" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
-  <rect x="1" y="1" width="1198" height="358" rx="19" stroke="#1E293B" stroke-width="2"/>
-  <path d="M225 76L305 108V174C305 228 271 268 225 288C179 268 145 228 145 174V108L225 76Z" fill="#0F172A" stroke="url(#shield)" stroke-width="5"/>
-  <path d="M225 110L275 130V172C275 208 253 235 225 250C197 235 175 208 175 172V130L225 110Z" fill="url(#shield)" fill-opacity="0.18" stroke="#38BDF8" stroke-width="2"/>
-  <path d="M202 180L218 196L250 162" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="365" y="158" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="2">CYSHIELD</text>
-  <text x="365" y="205" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22">Security Application Repository — Scaffold Initialized</text>
-  <rect x="365" y="232" width="215" height="34" rx="17" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.45"/>
-  <text x="387" y="254" fill="#7DD3FC" font-family="Consolas, monospace" font-size="14">PORTFOLIO • STATUS: PLANNED</text>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#orbA)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#orbB)"/>
+
+  <!-- Optical Liquid Glass Droplet Card -->
+  <rect x="64" y="42" width="1072" height="276" rx="34" fill="url(#glassCard)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="68" y="46" width="1064" height="268" rx="30" stroke="#263854" stroke-opacity="0.10" stroke-width="3"/>
+
+  <!-- Emblem -->
+  <path d="M225 84L301 114V176C301 226 269 264 225 282C181 264 149 226 149 176V114L225 84Z" fill="#FFFFFF" fill-opacity="0.48" stroke="url(#shield)" stroke-width="5"/>
+  <path d="M225 114L273 133V174C273 208 252 234 225 248C198 234 177 208 177 174V133L225 114Z" fill="url(#shield)" fill-opacity="0.16" stroke="#0284C7" stroke-width="2"/>
+  <path d="M201 182L217 198L251 163" stroke="#0284C7" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="360" y="120" fill="#0891B2" font-family="Consolas, monospace" font-size="14" font-weight="700" letter-spacing="4">CISHYA</text>
+  <text x="360" y="176" fill="#0F172A" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">cy<tspan fill="#0284C7">SH</tspan>ield</text>
+  <text x="360" y="218" fill="#334155" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21">Android Liquid Glass Anti-Phishing, File Scanner, IP &amp; Camera Shield</text>
+
+  <rect x="360" y="242" width="445" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.55" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="382" y="265" fill="#0F172A" font-family="Consolas, monospace" font-size="13" font-weight="700">100% ON-DEVICE • FROST LIQUID GLASS • MAX SHIELD</text>
 </svg>

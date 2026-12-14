@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Crystalline Liquid Glass Shield -->
+    <path
+        android:pathData="M54,23 L78,33 V53 C78,68.5 67.5,80.5 54,86 C40.5,80.5 30,68.5 30,53 V33 Z"
+        android:strokeWidth="2.4">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="23"
+                android:endX="78"
+                android:endY="86"
+                android:type="linear">
+                <item android:color="#CC1E3A5F" android:offset="0.0" />
+                <item android:color="#99112240" android:offset="0.55" />
+                <item android:color="#CC0B1528" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="32"
+                android:startY="24"
+                android:endX="76"
+                android:endY="84"
+                android:type="linear">
+                <item android:color="#FF99F6E4" android:offset="0.0" />
+                <item android:color="#FF38BDF8" android:offset="0.5" />
+                <item android:color="#FF818CF8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular Top Glass Facet -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,25.5 L75.5,34.5 V48 C64,44 43,45 32.5,52 V34.5 Z" />
+
+    <!-- Inner Luminous Core Shield -->
+    <path
+        android:pathData="M54,32 L70,39 V52.5 C70,63.5 63,72.2 54,76.4 C45,72.2 38,63.5 38,52.5 V39 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#9967E8F9">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="38"
+                android:startY="32"
+                android:endX="70"
+                android:endY="76"
+                android:type="linear">
+                <item android:color="#4D22D3EE" android:offset="0.0" />
+                <item android:color="#336366F1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cyber Check / Lock Beam -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45.5,54.5 L51.5,60.5 L63.5,47.5"
+        android:strokeColor="#FF67E8F9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+</vector>
