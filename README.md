@@ -2,14 +2,14 @@
 
 ![CyShield Repository Banner](./docs/previews/cyshield-cover.svg)
 
-> **Repository Status:** Initialized (Private Scaffold). Security application modules, implementation code, and UI/CLI previews will be built here next.
+> **Repository Status:** Initialized Portfolio Scaffold. Security application modules, implementation code, and UI/CLI previews will be built here next.
 > **Deployment & Security Posture:** No live endpoints, credentials, keys, or sensitive configuration files are stored in this repository.
 
 ---
 
 ## Overview
 
-**CyShield** is the dedicated private repository for Cishya's upcoming **security application** project.
+**CyShield** is the dedicated repository for Cishya's upcoming **security application** project.
 
 This initial commit sets up the clean repository layout, documentation index, secret-safe `.gitignore`, and visual preview directory so development, commits, and documentation remain self-contained from day one.
 
